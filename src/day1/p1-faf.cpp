@@ -79,7 +79,6 @@ int main() {
 
         int state = 50;
 
-
         const char* ptr = buffer.data();
         const char* end = ptr + size;
 
@@ -87,9 +86,10 @@ int main() {
             const bool is_right = (*ptr == 'R');
             ++ptr;
 
-            int number;
-            auto [next, ec] = std::from_chars(ptr, end, number);
-            ptr = next;
+            int number = 0;
+            while (ptr < end && *ptr >= '0' && *ptr <= '9') {
+                number = number * 10 + (*ptr++ - '0');
+            }
 
             if (ptr < end && *ptr == '\r') ++ptr;
             if (ptr < end && *ptr == '\n') ++ptr;

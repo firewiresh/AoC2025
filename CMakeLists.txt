@@ -33,3 +33,4 @@ add_executable(d1p1 src/day1/p1.cpp)
 add_executable(d1p1-faf src/day1/p1-faf.cpp)
 # P2
 add_executable(d1p2 src/day1/p2.cpp)
+add_executable(d1p2-faf src/day1/p2-faf.cpp)
