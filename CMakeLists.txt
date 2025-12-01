@@ -27,3 +27,9 @@ file(COPY ${INPUT_DIR} DESTINATION "${CMAKE_CURRENT_BINARY_DIR}")
 
 # Exe to make sure cmake is working
 add_executable(testcmake src/testcmake/main.cpp)
+
+### Day 1
+# P1
+add_executable(d1p1 src/day1/p1/main.cpp)
+# P2
+add_executable(d1p2 src/day1/p2/main.cpp)
