@@ -66,7 +66,7 @@
 #include "timer.h"
 
 int main() {
-    constexpr int iterations = 1000;
+    constexpr int iterations = 100000;
     Timer timer(iterations);
     int password = 0;
 
