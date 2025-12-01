@@ -22,6 +22,7 @@ ENDIF()
 ### Copy the input files dir to build
 file(COPY ${INPUT_DIR} DESTINATION "${CMAKE_CURRENT_BINARY_DIR}")
 
+include_directories(src/common)
 
 ### EXECUTABLES
 

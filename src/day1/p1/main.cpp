@@ -63,6 +63,7 @@
 #include <string>
 #include <fstream>
 #include <memory>
+#include "timer.h"
 
 bool get_dir(const std::string& line) {
     if (line.find('R') != std::string::npos) {
@@ -96,6 +97,8 @@ int rotate (const int state, const bool direction, const int number) {
 }
 
 int main() {
+    Timer timer;
+
     std::ifstream stream("input/day1/p1.txt");
     std::string line;
     int state = 50;
@@ -108,7 +111,11 @@ int main() {
         }
     }
 
+    timer.stop();
+
     std::cout << "Password: " << password << std::endl;
+
+    timer.print();
 
     return 0;
 }
